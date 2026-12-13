@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="620" height="250" viewBox="0 0 620 250" role="img" aria-labelledby="title description">
   <title id="title">Languages</title>
-  <desc id="description">TypeScript 74.8%, Python 7.1%, JavaScript 5.1%, PHP 3.7%, CSS 3.0%, Dart 1.6%, Other 4.6%</desc>
+  <desc id="description">TypeScript 89.5%, Python 2.4%, JavaScript 2.2%, PHP 1.3%, CSS 1.2%, SCSS 0.9%, Other 2.5%</desc>
   <style>
     text { font: 15px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #f0f6fc; font-variant-numeric: tabular-nums; }
     .muted { fill: #b3bac5; font-size: 13px; }
@@ -12,35 +12,35 @@
   <line x1="24" y1="45" x2="596" y2="45" stroke="#f59343" stroke-opacity=".45" />
   <circle cx="132" cy="144" r="76" fill="none" stroke="#30363d" stroke-width="25" />
   <g fill="none" stroke-width="25" transform="rotate(-90 132 144)">
-    <circle cx="132" cy="144" r="76" stroke="#f26155" stroke-dasharray="357.2993678578819 477.5220833456485" stroke-dashoffset="0" />
-    <circle cx="132" cy="144" r="76" stroke="#f59343" stroke-dasharray="34.00426401109691 477.5220833456485" stroke-dashoffset="-357.2993678578819" />
-    <circle cx="132" cy="144" r="76" stroke="#f3bf57" stroke-dasharray="24.547060006967587 477.5220833456485" stroke-dashoffset="-391.3036318689788" />
-    <circle cx="132" cy="144" r="76" stroke="#db78ad" stroke-dasharray="17.793165676263605 477.5220833456485" stroke-dashoffset="-415.8506918759464" />
-    <circle cx="132" cy="144" r="76" stroke="#ffb597" stroke-dasharray="14.290949345081454 477.5220833456485" stroke-dashoffset="-433.64385755220997" />
-    <circle cx="132" cy="144" r="76" stroke="#ad86e6" stroke-dasharray="7.768031794616862 477.5220833456485" stroke-dashoffset="-447.9348068972914" />
-    <circle cx="132" cy="144" r="76" stroke="#a95360" stroke-dasharray="21.819244653740213 477.5220833456485" stroke-dashoffset="-455.7028386919083" />
+    <circle cx="132" cy="144" r="76" stroke="#f26155" stroke-dasharray="427.5287069850126 477.5220833456485" stroke-dashoffset="0" />
+    <circle cx="132" cy="144" r="76" stroke="#f59343" stroke-dasharray="11.453528159204657 477.5220833456485" stroke-dashoffset="-427.5287069850126" />
+    <circle cx="132" cy="144" r="76" stroke="#f3bf57" stroke-dasharray="10.476587273829201 477.5220833456485" stroke-dashoffset="-438.98223514421727" />
+    <circle cx="132" cy="144" r="76" stroke="#db78ad" stroke-dasharray="5.993204971234576 477.5220833456485" stroke-dashoffset="-449.45882241804645" />
+    <circle cx="132" cy="144" r="76" stroke="#ffb597" stroke-dasharray="5.882353106676956 477.5220833456485" stroke-dashoffset="-455.45202738928106" />
+    <circle cx="132" cy="144" r="76" stroke="#ad86e6" stroke-dasharray="4.321141077573405 477.5220833456485" stroke-dashoffset="-461.334380495958" />
+    <circle cx="132" cy="144" r="76" stroke="#a95360" stroke-dasharray="11.866561772117095 477.5220833456485" stroke-dashoffset="-465.6555215735314" />
   </g>
   <text x="132" y="139" text-anchor="middle" class="muted">Top language</text>
   <text x="132" y="159" text-anchor="middle" class="top-language">TypeScript</text>
   <circle cx="276" cy="68" r="5" fill="#f26155" />
     <text x="292" y="68" dominant-baseline="middle">TypeScript</text>
-    <text x="588" y="68" dominant-baseline="middle" text-anchor="end" class="muted">74.8%</text>
+    <text x="588" y="68" dominant-baseline="middle" text-anchor="end" class="muted">89.5%</text>
     <circle cx="276" cy="92" r="5" fill="#f59343" />
     <text x="292" y="92" dominant-baseline="middle">Python</text>
-    <text x="588" y="92" dominant-baseline="middle" text-anchor="end" class="muted">7.1%</text>
+    <text x="588" y="92" dominant-baseline="middle" text-anchor="end" class="muted">2.4%</text>
     <circle cx="276" cy="116" r="5" fill="#f3bf57" />
     <text x="292" y="116" dominant-baseline="middle">JavaScript</text>
-    <text x="588" y="116" dominant-baseline="middle" text-anchor="end" class="muted">5.1%</text>
+    <text x="588" y="116" dominant-baseline="middle" text-anchor="end" class="muted">2.2%</text>
     <circle cx="276" cy="140" r="5" fill="#db78ad" />
     <text x="292" y="140" dominant-baseline="middle">PHP</text>
-    <text x="588" y="140" dominant-baseline="middle" text-anchor="end" class="muted">3.7%</text>
+    <text x="588" y="140" dominant-baseline="middle" text-anchor="end" class="muted">1.3%</text>
     <circle cx="276" cy="164" r="5" fill="#ffb597" />
     <text x="292" y="164" dominant-baseline="middle">CSS</text>
-    <text x="588" y="164" dominant-baseline="middle" text-anchor="end" class="muted">3.0%</text>
+    <text x="588" y="164" dominant-baseline="middle" text-anchor="end" class="muted">1.2%</text>
     <circle cx="276" cy="188" r="5" fill="#ad86e6" />
-    <text x="292" y="188" dominant-baseline="middle">Dart</text>
-    <text x="588" y="188" dominant-baseline="middle" text-anchor="end" class="muted">1.6%</text>
+    <text x="292" y="188" dominant-baseline="middle">SCSS</text>
+    <text x="588" y="188" dominant-baseline="middle" text-anchor="end" class="muted">0.9%</text>
     <circle cx="276" cy="212" r="5" fill="#a95360" />
     <text x="292" y="212" dominant-baseline="middle">Other</text>
-    <text x="588" y="212" dominant-baseline="middle" text-anchor="end" class="muted">4.6%</text>
+    <text x="588" y="212" dominant-baseline="middle" text-anchor="end" class="muted">2.5%</text>
 </svg>
