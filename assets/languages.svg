@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="620" height="250" viewBox="0 0 620 250" role="img" aria-labelledby="title description">
   <title id="title">Languages</title>
-  <desc id="description">TypeScript 89.1%, Python 2.7%, JavaScript 2.3%, PHP 1.2%, CSS 1.2%, SCSS 0.9%, Other 2.5%</desc>
+  <desc id="description">TypeScript 89.1%, Python 2.8%, JavaScript 2.3%, PHP 1.2%, CSS 1.2%, SCSS 0.9%, Other 2.5%</desc>
   <style>
     text { font: 15px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #f0f6fc; font-variant-numeric: tabular-nums; }
     .muted { fill: #b3bac5; font-size: 13px; }
@@ -12,13 +12,13 @@
   <line x1="24" y1="45" x2="596" y2="45" stroke="#f59343" stroke-opacity=".45" />
   <circle cx="132" cy="144" r="76" fill="none" stroke="#30363d" stroke-width="25" />
   <g fill="none" stroke-width="25" transform="rotate(-90 132 144)">
-    <circle cx="132" cy="144" r="76" stroke="#f26155" stroke-dasharray="425.70139408601847 477.5220833456485" stroke-dashoffset="0" />
-    <circle cx="132" cy="144" r="76" stroke="#f59343" stroke-dasharray="13.0387675938935 477.5220833456485" stroke-dashoffset="-425.70139408601847" />
-    <circle cx="132" cy="144" r="76" stroke="#f3bf57" stroke-dasharray="10.918423008740074 477.5220833456485" stroke-dashoffset="-438.740161679912" />
-    <circle cx="132" cy="144" r="76" stroke="#db78ad" stroke-dasharray="5.931189392604006 477.5220833456485" stroke-dashoffset="-449.65858468865207" />
-    <circle cx="132" cy="144" r="76" stroke="#ffb597" stroke-dasharray="5.8214845841800935 477.5220833456485" stroke-dashoffset="-455.58977408125605" />
-    <circle cx="132" cy="144" r="76" stroke="#ad86e6" stroke-dasharray="4.27642742843972 477.5220833456485" stroke-dashoffset="-461.41125866543615" />
-    <circle cx="132" cy="144" r="76" stroke="#a95360" stroke-dasharray="11.834397251772652 477.5220833456485" stroke-dashoffset="-465.68768609387587" />
+    <circle cx="132" cy="144" r="76" stroke="#f26155" stroke-dasharray="425.26659241617233 477.5220833456485" stroke-dashoffset="0" />
+    <circle cx="132" cy="144" r="76" stroke="#f59343" stroke-dasharray="13.47623613532012 477.5220833456485" stroke-dashoffset="-425.26659241617233" />
+    <circle cx="132" cy="144" r="76" stroke="#f3bf57" stroke-dasharray="10.9034422135285 477.5220833456485" stroke-dashoffset="-438.74282855149244" />
+    <circle cx="132" cy="144" r="76" stroke="#db78ad" stroke-dasharray="5.926727086870161 477.5220833456485" stroke-dashoffset="-449.6462707650209" />
+    <circle cx="132" cy="144" r="76" stroke="#ffb597" stroke-dasharray="5.817104814403754 477.5220833456485" stroke-dashoffset="-455.5729978518911" />
+    <circle cx="132" cy="144" r="76" stroke="#ad86e6" stroke-dasharray="4.273210076004796 477.5220833456485" stroke-dashoffset="-461.39010266629487" />
+    <circle cx="132" cy="144" r="76" stroke="#a95360" stroke-dasharray="11.858770603348834 477.5220833456485" stroke-dashoffset="-465.66331274229964" />
   </g>
   <text x="132" y="139" text-anchor="middle" class="muted">Top language</text>
   <text x="132" y="159" text-anchor="middle" class="top-language">TypeScript</text>
@@ -27,7 +27,7 @@
     <text x="588" y="68" dominant-baseline="middle" text-anchor="end" class="muted">89.1%</text>
     <circle cx="276" cy="92" r="5" fill="#f59343" />
     <text x="292" y="92" dominant-baseline="middle">Python</text>
-    <text x="588" y="92" dominant-baseline="middle" text-anchor="end" class="muted">2.7%</text>
+    <text x="588" y="92" dominant-baseline="middle" text-anchor="end" class="muted">2.8%</text>
     <circle cx="276" cy="116" r="5" fill="#f3bf57" />
     <text x="292" y="116" dominant-baseline="middle">JavaScript</text>
     <text x="588" y="116" dominant-baseline="middle" text-anchor="end" class="muted">2.3%</text>
